@@ -1,0 +1,29 @@
+<occupants>
+    <occupant>
+        <name>John</name>
+        <age>30</age>
+        <flatNo>101</flatNo>
+        <startDate>2020-01-15</startDate>
+    </occupant>
+
+    <occupant>
+        <name>Jane</name>
+        <age>28</age>
+        <flatNo>102</flatNo>
+        <startDate>2021-03-10</startDate>
+    </occupant>
+
+    <occupant>
+        <name>Emily</name>
+        <age>35</age>
+        <flatNo>201</flatNo>
+        <startDate>2019-08-22</startDate>
+    </occupant>
+
+    <occupant>
+        <name>Michael</name>
+        <age>40</age>
+        <flatNo>202</flatNo>
+        <startDate>2018-06-30</startDate>
+    </occupant>
+</occupants>
